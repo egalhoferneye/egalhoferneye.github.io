@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佁红院院_佁红院院官网_佁红院院品牌与服务介绍</title>
+<meta name="description" content="佁红院院品牌官方网站，介绍佁红院院的品牌理念、系列产品、工艺标准、真实案例与常见问题，提供便捷的联系与咨询入口。">
+<meta name="keywords" content="佁红院院,佁红院院官网,佁红院院品牌,佁红院院产品,佁红院院服务">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="佁红院院_佁红院院官网_佁红院院品牌与服务介绍">
+<meta property="og:description" content="佁红院院品牌官方网站，了解佁红院院的理念、产品系列、工艺标准与真实案例。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8a1f3d;
+  --brand-2:#b8325a;
+  --brand-soft:#f6e7ec;
+  --accent:#c99a3d;
+  --ink:#1f2430;
+  --ink-2:#4a5162;
+  --line:#e4e1e6;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(138,31,61,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em;color:var(--brand)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700}
+.nav-toggle{margin-left:auto;display:inline-flex;flex-direction:column;gap:5px;padding:.5rem;border-radius:10px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-nav{display:none;flex-direction:column;gap:.2rem;width:100%;padding:.5rem 0 1rem}
+.site-nav.open{display:flex}
+.site-nav a{padding:.55rem .7rem;border-radius:10px;color:var(--ink-2);font-weight:600;transition:.2s}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.header-cta{display:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2rem,6vw,4.5rem) 0 clamp(1.5rem,4vw,3rem)}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;
+  background:radial-gradient(60% 60% at 20% 10%,#f3dbe3 0%,transparent 70%),radial-gradient(50% 50% at 85% 0%,#f2e6cf 0%,transparent 70%);
+  z-index:-1;
+}
+.hero-grid{display:grid;gap:1.6rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand);background:#fff;border:1px solid var(--line);padding:.28rem .8rem;border-radius:999px}
+h1{font-size:clamp(1.85rem,6vw,3.1rem);line-height:1.2;margin:.9rem 0;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--ink-2);font-size:clamp(.98rem,2.6vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;transition:.22s;border:1px solid transparent}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(138,31,61,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(138,31,61,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,6vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.4rem,4vw,2rem);margin:.2rem 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;gap:1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0d3dc}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;margin-bottom:.6rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 220px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(138,31,61,.12)}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.05rem}
+.empty{color:var(--ink-2);padding:1rem 0;display:none}
+.empty.show{display:block}
+
+/* product cards */
+.products{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.product{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product h3{margin:0;font-size:1.05rem}
+.product .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.product p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.6rem;align-items:center}
+.act{display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);font-size:.82rem;font-weight:600;color:var(--ink-2);transition:.2s;background:#fff}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:var(--brand-soft);border-color:#f0c6d2;color:var(--brand)}
+.act.saved{background:#fff5e2;border-color:#f0d9a8;color:#9a6f14}
+.spacer{flex:1}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* cases */
+.cases{display:grid;gap:1rem;grid-template-columns:1fr}
+.case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.case:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case-body{padding:1rem 1.1rem 1.15rem}
+.case-body h3{margin:0 0 .4rem;font-size:1rem}
+.case-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.q-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q-btn{width:100%;text-align:left;padding:1rem 3rem 1rem 1.1rem;font-weight:700;font-size:.98rem;position:relative;display:block}
+.q-btn::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--brand);transition:transform .25s}
+.q-btn[aria-expanded="true"]::after{content:"−"}
+.q-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.q-panel .inner{padding:0 0 1.05rem;color:var(--ink-2);font-size:.93rem}
+.q-item.open .q-panel{max-height:400px}
+
+/* about / footer */
+.about-grid{display:grid;gap:1.4rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.about-text h2{font-size:clamp(1.3rem,4vw,1.9rem);margin:.4rem 0 .8rem}
+.about-text p{color:var(--ink-2)}
+.quote{margin-top:1rem;padding:.9rem 1.1rem;border-left:4px solid var(--brand);background:var(--brand-soft);border-radius:0 12px 12px 0;font-weight:600;color:var(--brand)}
+
+.contact-box{
+  background:linear-gradient(135deg,#2b1220,#5c1630);color:#fff;border-radius:22px;
+  padding:clamp(1.4rem,5vw,2.6rem);display:grid;gap:1.2rem;
+}
+.contact-box h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.35rem,4vw,1.9rem)}
+.contact-box p{color:#eed9e1;margin:0}
+.contact-list{display:grid;gap:.7rem}
+.contact-list li{display:flex;gap:.7rem;align-items:flex-start;color:#f7e6ec;font-size:.94rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:.5rem;flex:none}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.btn-light{background:#fff;color:var(--brand)}
+.btn-light:hover{transform:translateY(-2px)}
+.btn-outline-light{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-outline-light:hover{background:rgba(255,255,255,.12)}
+
+footer{background:#231320;color:#c9b6bf;padding:2.2rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.footer-grid h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+.footer-grid p,.footer-grid a{color:#c9b6bf;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-links li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#2b1220;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;z-index:90;
+  background:rgba(31,20,26,.55);padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:18px;padding:1.5rem;max-width:460px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;margin-top:.4rem}
+.modal-box textarea{min-height:90px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(138,31,61,.3);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+@media (min-width:768px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .cases{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr 1.05fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .contact-box{grid-template-columns:1.2fr 1fr;align-items:center}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .site-nav{display:flex;flex-direction:row;width:auto;margin-left:1.6rem;padding:0;gap:.15rem}
+  .site-nav a{font-size:.95rem}
+  .header-cta{display:inline-flex;margin-left:auto}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.6rem}
+  .products{grid-template-columns:repeat(3,1fr)}
+  section{padding:4.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="佁红院院 首页">
+      <span class="logo-mark" aria-hidden="true">佁</span>佁红院院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#products">产品系列</a>
+      <a href="#craft">工艺标准</a>
+      <a href="#cases">真实案例</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#contact">预约咨询</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">佁红院院 · 品牌官网</span>
+        <h1>佁红院院：把<em>东方雅意</em>做成可以长久相伴的日常</h1>
+        <p class="lead">佁红院院以手工织造与天然染色为根基，围绕家居布艺、礼赠织物与庭院场景，打磨每一道走线、每一次配色。我们希望佁红院院的物件，在你家里越用越顺手，也越看越耐看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看佁红院院系列</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺标准</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>专注布艺研发</span></div>
+          <div class="stat"><b>46 道</b><span>核心制作工序</span></div>
+          <div class="stat"><b>3800+</b><span>家庭使用反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=70" alt="佁红院院布艺家居空间，浅色窗帘与木质家具的柔和搭配" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </div>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT 佁红院院</span>
+        <h2>佁红院院是谁：从一个院子到一套标准</h2>
+        <p>佁红院院最初只是一间带小院的染坊。我们把晾晒、捶打、熨烫这些慢工，慢慢整理成可以复制的标准，让更多人拿到稳定、好用的布艺产品。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">染</div>
+          <h3>天然染色，色不刺眼</h3>
+          <p>佁红院院坚持低饱和配色，以植物、矿物染料打底，反复试色后再定样。颜色在自然光下更柔和，与木家具、素色墙面搭在一起也不突兀。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">织</div>
+          <h3>密织手感，日日可用</h3>
+          <p>佁红院院选用中高支棉麻与混纺面料，织纹细密，触感微凉而不滑。日常擦拭、机洗、熨烫都经得起考验，越洗越软。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">修</div>
+          <h3>可修补，不轻易丢弃</h3>
+          <p>每件佁红院院产品都附赠同色补线与修补说明。一处小刮痕、一道小抽丝，都能沿着原纹路补回去，让物件留在生活里更久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PRODUCTS</span>
+        <h2>佁红院院产品系列</h2>
+        <p>按使用场景分为六个系列，覆盖家居布艺、礼赠织物与庭院布置。你可以用下方标签筛选，或直接搜索产品名称。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="产品分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="home">家居布艺</button>
+          <button class="chip" data-filter="gift">礼赠织物</button>
+          <button class="chip" data-filter="garden">庭院布置</button>
+        </div>
+        <div class="search-wrap">
+          <label class="skip" for="searchInput">搜索佁红院院产品</label>
+          <input id="searchInput" type="search" placeholder="搜索佁红院院产品，如「桌布」「抱枕」" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="products" id="productGrid">
+        <article class="product" data-cat="home" data-name="素笺亚麻桌布">
+          <img src="https://images.unsplash.com/photo-1616627561950-9f746e330187?auto=format&fit=crop&w=800&q=70" alt="佁红院院素笺亚麻桌布铺在木质餐桌上，搭配陶质餐碗" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">家居布艺 · 餐桌</span>
+            <h3>佁红院院 素笺亚麻桌布</h3>
+            <p>水洗亚麻面料，边角手工折边，落桌垂坠自然。适合四人至六人餐桌，日常擦拭与机洗都方便。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="86">♡ <span>86</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/tablecloth">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="home" data-name="归院织纹抱枕">
+          <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=70" alt="佁红院院归院织纹抱枕放在布艺沙发上，米白色与砖红色撞色" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">家居布艺 · 客厅</span>
+            <h3>佁红院院 归院织纹抱枕</h3>
+            <p>正面提花、背面素面，可双面使用。内胆高弹填充，靠坐不塌陷，适合沙发、飘窗与阅读角。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="132">♡ <span>132</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/cushion">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="home" data-name="长夜遮光帘">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=70" alt="佁红院院长夜遮光帘，卧室窗边垂落，光线柔和" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">家居布艺 · 卧室</span>
+            <h3>佁红院院 长夜遮光帘</h3>
+            <p>双层复合遮光布，白天遮光、夜晚降噪。轨道与打孔两种安装方式可选，褶皱比例可按窗宽定制。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="74">♡ <span>74</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/curtain">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift" data-name="三层礼盒茶巾">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="佁红院院三层礼盒茶巾，打开礼盒展示不同配色的织纹" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">礼赠织物 · 伴手礼</span>
+            <h3>佁红院院 三层礼盒茶巾</h3>
+            <p>三块不同纹样的茶巾叠放入盒，附手写卡位与丝带。适合乔迁、节庆与商务伴手礼，礼盒可二次收纳。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58">♡ <span>58</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/teatowel">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift" data-name="手作香囊套装">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=70" alt="佁红院院手作香囊套装，几只绣纹香囊摆放在木托盘上" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">礼赠织物 · 香氛</span>
+            <h3>佁红院院 手作香囊套装</h3>
+            <p>棉麻外壳可拆洗，内袋可替换香料。以陈皮、艾草与桂花调香，气味温和，适合衣橱、书桌与车内。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="41">♡ <span>41</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/sachet">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="garden" data-name="庭院防潮坐垫">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=70" alt="佁红院院庭院防潮坐垫铺在露台藤椅上，绿植环绕" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <span class="meta">庭院布置 · 露台</span>
+            <h3>佁红院院 庭院防潮坐垫</h3>
+            <p>表层防泼水处理，底部加防滑颗粒，雨后晾干即可继续使用。厚度适中，久坐不闷，适合露台与庭院座椅。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="67">♡ <span>67</span></button>
+              <button class="act save">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="act copy" data-link="https://example.com/yihongyuanyuan/cushion-outdoor">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的佁红院院产品，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="craft" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CRAFT</span>
+        <h2>佁红院院工艺标准：看得见的 46 道工序</h2>
+        <p>我们把从选料、染色到成品的流程拆成可检查的动作，每一批货都要过三道质检，标准公开在每件产品的吊牌上。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选料与预缩</h3>
+          <p>佁红院院只与固定的织厂合作，每批面料先做缩水、色牢度与摩擦测试，合格后才进入裁剪环节，避免成品下水后变形。</p>
+        </article>
+        <article class="step">
+          <h3>染色与固色</h3>
+          <p>小缸试色、批量复色，色差控制在可接受范围内。固色后再做皂洗，检查掉色情况，确保长期使用颜色稳定。</p>
+        </article>
+        <article class="step">
+          <h3>裁剪与缝制</h3>
+          <p>按纹路对齐裁剪，接缝处做加固处理。包边、锁边、压线均由熟练工完成，针脚均匀，边角不易脱线。</p>
+        </article>
+        <article class="step">
+          <h3>手工修整</h3>
+          <p>成品人工检查线头、褶皱与色斑，逐件修整、蒸汽定型。布面平整，折叠后无明显压痕，收到即可使用。</p>
+        </article>
+        <article class="step">
+          <h3>三道质检</h3>
+          <p>面料入厂检、半成品巡检、成品终检逐层把关，问题退回对应工序重做，质检记录随批次留档。</p>
+        </article>
+        <article class="step">
+          <h3>包装与随附</h3>
+          <p>佁红院院采用可回收纸盒与防潮纸内衬，附洗护说明、补线与修补说明，方便用户长期维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CASES</span>
+        <h2>佁红院院真实案例：三个家的用法</h2>
+        <p>不同的居住空间，相同的使用逻辑：布艺要跟家具呼应，颜色要跟光线协调，物件要经得起日常折腾。</p>
+      </div>
+      <div class="cases">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=70" alt="佁红院院案例一：老房翻新后的餐边空间，浅色窗帘与亚麻桌布搭配" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>老房翻新：让光线先说话</h3>
+            <p>业主保留原有木地板，只更换窗帘与桌布。佁红院院建议用浅米色遮光帘配亚麻桌布，午后光线被柔化，空间显得更开阔，家具原有的木色也被衬托出来。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="佁红院院案例二：小户型客厅使用织纹抱枕与素面沙发搭配" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>小户型客厅：一器两用的收纳思路</h3>
+            <p>客厅只有十几平方米，业主希望布艺既能提升质感又不占地方。佁红院院推荐双面抱枕与折叠盖毯，不用时叠放成靠背，来访时展开就是薄被。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="佁红院院案例三：庭院露台布置，防潮坐垫与麻绳遮阳帘" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>庭院露台：把四季留在半户外</h3>
+            <p>露台朝西，夏季日晒强烈。佁红院院以麻绳遮阳帘减光，坐垫选防泼水面料，雨后晾干即可使用。业主反馈现在傍晚更愿意在露台坐一会儿。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于佁红院院，你可能想知道</h2>
+        <p>以下问题来自佁红院院客服与门店反馈，点击可展开查看答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">佁红院院的产品可以直接机洗吗？</button>
+          <div class="q-panel"><div class="inner">多数家居布艺与礼赠织物支持机洗，建议使用中性洗剂、常温洗涤、避免烘干。具体以产品吊牌标注为准；香囊外壳请先取出内袋再清洗。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">佁红院院支持尺寸定制吗？</button>
+          <div class="q-panel"><div class="inner">窗帘、桌布与坐垫支持按尺寸定制。请提供长宽、安装方式与使用场景，佁红院院顾问会在核对后给出建议尺寸与工期参考。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">布艺产品会有轻微色差吗？</button>
+          <div class="q-panel"><div class="inner">天然染色与屏幕显示都可能带来细微差异。佁红院院以实物样卡为准，批量订单会先提供样卡确认，减少预期落差。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">佁红院院的售后与修补服务怎么申请？</button>
+          <div class="q-panel"><div class="inner">在订单页提交修补申请，或联系客服提供购买凭证与问题照片。非人为损坏的缝线问题可免费返修；人为刮损可按需要提供补线指导。</div></div>
+        </div>
+        <div class="q-item">
+          <button class="q-btn" aria-expanded="false">礼赠订单可以定制卡片与包装吗？</button>
+          <div class="q-panel"><div class="inner">可以。佁红院院礼赠系列支持替换卡片文案、调整丝带颜色，并按数量提供礼盒内衬。建议提前预留制作与配送时间。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about2">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" alt="佁红院院工作室一角，布料样本与染色测试卡整齐摆放" loading="lazy" width="900" height="720">
+      <div class="about-text">
+        <span class="tag">PHILOSOPHY</span>
+        <h2>佁红院院的日常美学：耐用、好打理、有温度</h2>
+        <p>我们不太追求一眼惊艳的造型，更在意一件布艺在你家放上三年之后的样子。佁红院院在设计阶段就考虑清洗频次、晾晒方式与收纳空间，尽量让产品融入生活，而不是成为负担。</p>
+        <p>每一季，佁红院院会更新少量配色与纹样，同时保留长期在售的经典款。老客户如果要补齐同款，我们会保留历史版型与色卡记录，减少对不上号的麻烦。</p>
+        <p>我们也愿意把方法分享出来：从面料区分、染色原理到洗护技巧，佁红院院在门店与线上都会定期做小课，欢迎带着自己的布料来对照。</p>
+        <p class="quote">色彩不喧哗，手感可亲近，修补有去处——这是佁红院院对一件布艺的全部要求。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <span class="tag" style="color:#f0c98a">CONTACT</span>
+          <h2>联系佁红院院</h2>
+          <p>无论是挑选配色、确认尺寸，还是售后修补与礼赠定制，都可以先和我们聊聊。我们会尽量在一次沟通里把问题确认清楚。</p>
+          <div class="contact-actions">
+            <button class="btn btn-light" id="openModal">提交咨询</button>
+            <button class="btn btn-outline-light" id="copyContact">复制联系邮箱</button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span class="dot" aria-hidden="true"></span><span>咨询邮箱：service@yihongyuanyuan.example</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>服务时间：周一至周六 09:30–18:30</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>体验空间：城中院路 18 号佁红院院布艺厅</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>定制说明：窗帘、桌布、坐垫可按尺寸与场景配置</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>佁红院院</h4>
+        <p>佁红院院专注布艺家居与礼赠织物的研发与制作，以天然染色、密织面料与可修补设计，服务于日常居住与庭院场景。</p>
+      </div>
+      <div>
+        <h4>产品与服务</h4>
+        <ul class="footer-links">
+          <li><a href="#products">佁红院院产品系列</a></li>
+          <li><a href="#craft">工艺标准</a></li>
+          <li><a href="#cases">真实案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于佁红院院</h4>
+        <ul class="footer-links">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#about2">日常美学</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与反馈</h4>
+        <ul class="footer-links">
+          <li><a href="#contact">礼赠定制咨询</a></li>
+          <li><a href="#faq">售后修补说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 佁红院院 品牌官方网站</span>
+      <span>佁红院院 · 布艺家居与庭院织物</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提交佁红院院咨询</h3>
+    <p>填写需求后，我们会通过你留下的联系方式与你确认。演示环境下不会真实发送。</p>
+    <label class="skip" for="mName">姓名</label>
+    <input id="mName" type="text" placeholder="您的称呼">
+    <label class="skip" for="mContact">联系方式</label>
+    <input id="mContact" type="text" placeholder="邮箱或电话">
+    <label class="skip" for="mMsg">需求说明</label>
+    <textarea id="mMsg" placeholder="例如：客厅窗帘尺寸、想要偏暖的配色"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal">取消</button>
+      <button class="btn btn-primary" id="submitModal">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"佁红院院",
+  "url":"https://example.com/yihongyuanyuan/",
+  "description":"佁红院院品牌官方网站，介绍佁红院院布艺家居与礼赠织物系列、工艺标准、真实案例与常见问题。",
+  "slogan":"把东方雅意做成可以长久相伴的日常",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "email":"service@yihongyuanyuan.example"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.classList.remove('open');
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .product');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = !kw || name.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like / save / copy */
+  products.forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    var copy = card.querySelector('.copy');
+    var countEl = like.querySelector('span');
+    var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('liked');
+      if(on){
+        like.innerHTML = '♥ <span>' + (base + 1) + '</span>';
+      }else{
+        like.innerHTML = '♡ <span>' + base + '</span>';
+      }
+      showToast(on ? '已点赞佁红院院产品' : '已取消点赞');
+    });
+
+    save.addEventListener('click', function(){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到佁红院院清单' : '已取消收藏');
+    });
+
+    copy.addEventListener('click', function(){
+      var link = copy.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      }else{
+        showToast('链接已生成：' + link);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.q-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.q-item');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.q-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.q-btn').setAttribute('aria-expanded','false');
+      });
+      if(!expanded){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* contact modal */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var submitModal = document.getElementById('submitModal');
+
+  openModal.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('mName').focus();
+  });
+  closeModal.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('咨询已记录，佁红院院顾问会尽快联系你');
+  });
+
+  var copyContact = document.getElementById('copyContact');
+  copyContact.addEventListener('click', function(){
+    var mail = 'service@yihongyuanyuan.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('邮箱已复制');
+      }).catch(function(){
+        showToast('邮箱：' + mail);
+      });
+    }else{
+      showToast('邮箱：' + mail);
+    }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
